@@ -17,7 +17,7 @@ A structured database-driven system developed using **Python and SQL** to manage
 
 ## Project Structure
 ```text
-project/
+student-internship-database-management-system/
 │
 ├── application.py (Core application logic)
 ├── database.py (Database files / schema)

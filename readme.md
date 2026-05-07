@@ -16,15 +16,17 @@ A structured database-driven system developed using **Python and SQL** to manage
 ---
 
 ## Project Structure
+```text
 project/
 │
-├── application/ (Core application logic)
-├── database/ (Database files / schema)
-├── student/ (Student data handling)
-├── internship/ (Internship data logic)
-├── report/ (Report generation module)
-└── main/ (Main execution script)
-
+├── application.py (Core application logic)
+├── database.py (Database files / schema)
+├── student.py (Student data handling)
+├── internship.db (DataBase created to store the data)
+├── internship.py (Internship data logic)
+├── report.py (Report generation module)
+└── main.py (Main execution script)
+```
 ---
 
 ## Technologies Used
